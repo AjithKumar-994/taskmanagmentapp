@@ -1,0 +1,6 @@
+@react_taskapp.Server_HostAddress = http://localhost:5111
+
+GET {{react_taskapp.Server_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
